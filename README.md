@@ -4,6 +4,8 @@
 
 I turn sales and operations data into dashboards that show what to fix next.
 
+**Open to junior data analyst roles.**
+
 [Portfolio](https://portfolio-ten-dun-3thjhixm23.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ahmed-sherif-2465382a6) · [Email](mailto:ahmedasherif122@gmail.com)
 
 ## Projects
